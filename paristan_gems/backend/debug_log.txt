@@ -1,0 +1,102 @@
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+
+
+RAW INPUT:
+{"name":"Aqeel Ali","email":"saqibhayatii786@gmail.com","phone":"03421569988","address":"karachi","country":"PK","city":"karachi","postal_code":"344435","items":[{"name":"Ruby","price":25000,"quantity":1}]}
+
+DECODED DATA:
+Array
+(
+    [name] => Aqeel Ali
+    [email] => saqibhayatii786@gmail.com
+    [phone] => 03421569988
+    [address] => karachi
+    [country] => PK
+    [city] => karachi
+    [postal_code] => 344435
+    [items] => Array
+        (
+            [0] => Array
+                (
+                    [name] => Ruby
+                    [price] => 25000
+                    [quantity] => 1
+                )
+
+        )
+
+)
+
+
+TOTAL: 25000
+ITEMS_JSON: [{"name":"Ruby","price":25000,"quantity":1}]
+
